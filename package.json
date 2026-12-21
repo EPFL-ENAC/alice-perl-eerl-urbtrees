@@ -25,7 +25,7 @@
     "maplibregl-scale-legend": "github:EPFL-ENAC/maplibregl-scale-legend#1.1.0",
     "maplibregl-theme-switcher": "github:EPFL-ENAC/maplibregl-theme-switcher#1.1.0",
     "marked": "^5.1.0",
-    "papaparse": "^5.4.1",
+    "papaparse": "^5.7.1",
     "pinia": "^2.0.32",
     "vue": "^3.2.47",
     "vue-i18n": "^9.2.2",
